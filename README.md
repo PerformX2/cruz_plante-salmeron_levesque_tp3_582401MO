@@ -4,7 +4,7 @@ Voici le répertoire Github pour le travail personel 3 en réalité mixte (Coll�
 
 Ce répertoire contient le projet unity et les médias de la conceptualisation du projet et du projet " L'ASCENSION ".
 
-Ce travail a été fait par Nicolas Cruz, Félix Lévesque et Alexandre Plante-Salmeron. Ce projet a été fait avec Unity (2022.3.62f3).
+Ce travail a été fait par Nicolas Cruz, Alexandre Plante-Salmeron et  Félix Lévesque. Ce projet a été fait avec Unity (2022.3.62f3).
 
 
 ### Description du projet
