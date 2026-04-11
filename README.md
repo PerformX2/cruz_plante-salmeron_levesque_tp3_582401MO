@@ -1,17 +1,17 @@
 # Bienvenue dans notre répertoire!
 
-Voici le répositoire Github pour le travail personel 3 en réalité mixte (Collège Montmorency H26). 
+Voici le répertoire Github pour le travail personel 3 en réalité mixte (Collège Montmorency H26). 
 
-Ce répositoire contient le projet unity et les médias de la conceptualisation du projet et du projet " L'ASCENSION ".
+Ce répertoire contient le projet unity et les médias de la conceptualisation du projet et du projet " L'ASCENSION ".
 
-Ce travail a été fait par Nicolas Cruz, Félix Lévesque et Alexandre Plante-Salmeron. Ce projet a été fait sur Unity (2022.3.62f3).
+Ce travail a été fait par Nicolas Cruz, Félix Lévesque et Alexandre Plante-Salmeron. Ce projet a été fait avec Unity (2022.3.62f3).
 
 
 ### Description du projet
 
 #### L'ASCENSION
 
-Un aventurier se promène dans une forêt lorsqu'il fait une chute dans un gouffre proche d'une mine. Il se retrouve piégé au plus profond d'une grotte inexplorée.
+Un aventurier se promène dans une forêt. Tout à coup, il fait une chute dans un gouffre proche d'une mine. Il se retrouve piégé au plus profond d'une grotte magique et inexplorée.
 Son seul espoir de survie : traverser ce lieu rempli de mystères pour regagner la surface.
 
 C'est un jeu de type puzzle, platformer, VR et first person. Ce jeux est inspiré par le jeu "Only up". Le joueur peut perdre de la progression s'il tombe en bas. Il y a aussi un objet ramassable pour se téléporter contrairement à "Only up".
