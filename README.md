@@ -9,7 +9,7 @@ Ce travail a été fait par Nicolas Cruz, Félix Lévesque et Alexandre Plante-S
 
 ### Description du projet
 
-## L'ASCENSION
+#### L'ASCENSION
 
 Un aventurier se promène dans une forêt lorsqu'il fait une chute dans un gouffre proche d'une mine. Il se retrouve piégé au plus profond d'une grotte inexplorée.
 Son seul espoir de survie : traverser ce lieu rempli de mystères pour regagner la surface.
